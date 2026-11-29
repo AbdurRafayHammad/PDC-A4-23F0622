@@ -46,7 +46,6 @@ Output lines from different ranks may appear in any order.
 - Q2b primes in [2, 100000]: 9592.
 - Q2c matrix-vector (p = 2, 4): matches the serial result.
 
-<paste your own output screenshots here, e.g. ![Q1a](screenshots/q1a.png)>
 
 ## Results
 
